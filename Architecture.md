@@ -1,0 +1,1 @@
+![](https://github.com/alexislargaiolli/my-manager-angular/blob/master/MM%20Architecture.png)
