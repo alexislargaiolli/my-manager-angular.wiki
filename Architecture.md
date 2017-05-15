@@ -1,1 +1,1 @@
-![](https://github.com/alexislargaiolli/my-manager-angular/blob/master/MM%20Architecture.png)
+![](https://github.com/alexislargaiolli/my-manager-angular/blob/master/architecture.png)
